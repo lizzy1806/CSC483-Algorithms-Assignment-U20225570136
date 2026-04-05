@@ -1,8 +1,10 @@
-# CSC483 Algorithms Assignment
-
-## Description
-Search and sorting algorithms implementation.
-
 ## Run
+
+Compile:
 javac *.java
-java SearchBenchmark
+
+Run Search Benchmark:
+java com.csc483.assignment1.search.SearchBenchmark
+
+Run Sort Benchmark:
+java com.csc483.assignment2.sorting.SortBenchmark
